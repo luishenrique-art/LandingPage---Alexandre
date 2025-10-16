@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariana Costa | Personal Trainer - Avaliação Gratuita</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>TRANSFORME SEU CORPO, CONQUISTE SUA ROTINA.</h1>
+            <p class="subtitle">Treinos personalizados e sustentáveis que se encaixam perfeitamente na sua vida corrida. Resultados reais, sem "projetos de verão".</p>
+            <a href="#formulario" class="cta-button primary-cta">
+                AGENDAR MINHA AVALIAÇÃO GRATUITA (30 MIN)
+            </a>
+            <p class="cta-small-text">*Acompanhamento online e presencial para uma vida ativa e sem desculpas.</p>
+        </div>
+    </header>
+
+    <section id="sobre" class="section dark-bg">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="marianacosta_casual.jpg" alt="Mariana Costa Personal Trainer" class="profile-pic">
+            </div>
+            <div class="about-text">
+                <h2>MARIANA COSTA: SUA PARCEIRA NO MOVIMENTO</h2>
+                <p>Eu não acredito em dietas radicais ou treinos que te deixam esgotado. Meu método, desenvolvido em <strong>10 anos de experiência</strong>, é focado na <strong>sustentabilidade</strong>. Te ajudo a integrar o movimento na sua rotina corrida, alcançando resultados que você consegue manter.</p>
+                <p>É sobre força, saúde e <strong>liberdade</strong>. Seus resultados são a minha missão!</p>
+                <div class="credentials">
+                    <span><i class="fas fa-check-circle"></i> 10 Anos de Experiência</span>
+                    <span><i class="fas fa-check-circle"></i> Especialista em Treino Funcional</span>
+                    <span><i class="fas fa-check-circle"></i> Pós-Graduada em Fisiologia do Exercício</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="section light-bg">
+        <div class="container">
+            <h2>SUAS METAS, MEU PLANO PERSONALIZADO</h2>
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Hipertrofia e Definição</h3>
+                    <p>Para quem já treina, mas estagnou. Foco em periodização avançada e técnica refinada para otimizar o ganho de massa muscular.</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-fire-alt"></i>
+                    <h3>Emagrecimento Sustentável</h3>
+                    <p>Para quem busca perder peso sem terrorismo. Treinos de alta eficiência que maximizam a queima calórica e aceleram o metabolismo.</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Consultoria Online Flex</h3>
+                    <p>A solução ideal para rotinas imprevisíveis. Tenha seu treino na palma da mão, com suporte e ajustes semanais, onde você estiver.</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-walking"></i>
+                    <h3>Início Sem Trauma</h3>
+                    <p>Para o iniciante que se sente intimidado pela academia. Foco no domínio da técnica, confiança e prevenção de lesões.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resultados" class="section dark-bg">
+        <div class="container">
+            <h2>PARE DE TENTAR. COMECE A CONQUISTAR.</h2>
+            <div class="results-grid">
+                
+                <div class="result-card">
+                    <div class="before-after">
+                        <img src="antes_depois_joao.jpg" alt="João" class="before">
+                    </div>
+                    <p class="testimonial">"Eu ia à academia, mas não via nada. A Mariana organizou meu treino de uma forma que fez todo o sentido para minha rotina de trabalho. Em 6 meses, ganhei a massa muscular que busquei por anos."</p>
+                    <p class="client-name">**João P., 38 anos**</p>
+                </div>
+
+                <div class="result-card">
+                    <div class="before-after">
+                         <img src="antes_depois_carla.jpg" alt="Carla" class="before">
+                    </div>
+                    <p class="testimonial">"Minha energia estava baixa. Com o plano online da Mariana, consigo treinar em casa e no parque. Ela me devolveu a saúde e a confiança!"</p>
+                    <p class="client-name">**Carla F., 45 anos**</p>
+                </div>
+            </div>
+
+            <div class="cta-footer-results">
+                <h3>VOCÊ É O PRÓXIMO RESULTADO. COMECE AGORA:</h3>
+                <a href="#formulario" class="cta-button primary-cta">
+                    SIM, QUERO MINHA AVALIAÇÃO GRATUITA!
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="formulario" class="section form-section light-bg">
+        <div class="container">
+            <div class="form-box">
+                <h3>AGENDE SUA AVALIAÇÃO INICIAL GRATUITA (30 Min)</h3>
+                <p>Vamos conversar sobre sua rotina, seus desafios e seus objetivos para desenharmos um caminho exclusivo para você. Sem compromisso, 100% focado no seu sucesso.</p>
+                
+                <form action="SEU_ENDPOINT_DE_FORMULARIO" method="POST">
+                    
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="whatsapp">Melhor WhatsApp para Contato:</label>
+                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="(XX) XXXXX-XXXX" required>
+
+                    <label>Qual seu principal objetivo hoje?</label>
+                    <div class="objective-options">
+                        <input type="radio" id="obj1" name="objetivo" value="Emagrecer" required>
+                        <label for="obj1">Emagrecer e Perder Gordura</label><br>
+
+                        <input type="radio" id="obj2" name="objetivo" value="Ganhar Massa">
+                        <label for="obj2">Ganhar Massa Muscular/Hipertrofia</label><br>
+
+                        <input type="radio" id="obj3" name="objetivo" value="Mais Saúde">
+                        <label for="obj3">Mais Saúde e Disposição</label><br>
+
+                        <input type="radio" id="obj4" name="objetivo" value="Outro">
+                        <label for="obj4">Outro</label>
+                    </div>
+
+                    <button type="submit" class="cta-button primary-cta">
+                        GARANTIR MEU HORÁRIO GRÁTIS
+                    </button>
+                    <p class="form-disclaimer">Após o envio, Mariana entrará em contato via WhatsApp em até 2 horas para confirmar o agendamento.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="URL_DO_INSTAGRAM" target="_blank" aria-label="Instagram de Mariana Costa"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/SEU_NUMERO_WHATSAPP" target="_blank" aria-label="WhatsApp de Mariana Costa"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2025 Mariana Costa Personal Trainer Online e Presencial. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

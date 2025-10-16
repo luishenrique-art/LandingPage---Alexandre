@@ -1,0 +1,430 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* VARIÁVEIS DE COR E TIPOGRAFIA */
+:root {
+    --primary-color: #000000; /* Preto Principal */
+    --secondary-color: #333333; /* Cinza Escuro para seções */
+    --accent-color: #FF5722; /* Laranja Vibrante - CTA e Destaque */
+    --light-bg: #ffffff;
+    --dark-bg: #1c1c1c;
+    --text-light: #ffffff;
+    --text-dark: #333333;
+
+    --font-heading: 'Oswald', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+/* ESTRUTURA GLOBAL */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.dark-bg {
+    background-color: var(--dark-bg);
+    color: var(--text-light);
+}
+
+.light-bg {
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 3.5em;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 2.5em;
+}
+
+/* BOTÃO CTA (CALL TO ACTION) */
+.cta-button {
+    display: inline-block;
+    padding: 15px 30px;
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1.1em;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 50px;
+    transition: background-color 0.3s, transform 0.3s;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.primary-cta {
+    background-color: var(--accent-color);
+    color: var(--text-light);
+    border: 2px solid var(--accent-color);
+}
+
+.primary-cta:hover {
+    background-color: #e64a19; /* Laranja um pouco mais escuro */
+    transform: translateY(-2px);
+}
+
+
+/* 1. HERO SECTION */
+.hero {
+    background: url('marianacosta_hero.jpg') no-repeat center center/cover; /* SUBSTITUA por uma foto de alta qualidade */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Sobreposição escura */
+    z-index: 2;
+}
+
+.hero-content {
+    color: var(--text-light);
+    z-index: 3;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.hero-content .subtitle {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+}
+
+.cta-small-text {
+    font-size: 0.9em;
+    margin-top: 15px;
+    opacity: 0.8;
+}
+
+/* 2. SOBRE MIM SECTION */
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    text-align: left;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 250px;
+}
+
+.profile-pic {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 8px; /* Borda sutil */
+    border: 4px solid var(--accent-color);
+}
+
+.about-text {
+    flex: 2;
+}
+
+.about-text h2 {
+    text-align: left;
+    margin-top: 0;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    color: #ccc;
+}
+
+.credentials {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.credentials span {
+    background-color: var(--accent-color);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 600;
+    color: var(--text-light);
+}
+
+/* 3. SERVIÇOS SECTION */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.service-card {
+    background-color: var(--dark-bg);
+    color: var(--text-light);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.service-card i {
+    font-size: 2.5em;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.5em;
+    color: var(--accent-color);
+}
+
+.service-card p {
+    font-size: 1em;
+    color: #ccc;
+}
+
+/* 4. PROVA SOCIAL SECTION */
+.results-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.result-card {
+    background-color: var(--secondary-color);
+    padding: 25px;
+    border-radius: 8px;
+    width: 45%;
+    text-align: center;
+}
+
+.before-after {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.before-after img {
+    width: 50%;
+    height: auto;
+    border-radius: 5px;
+    border: 2px solid var(--accent-color);
+}
+
+.testimonial {
+    font-style: italic;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: #fff;
+}
+
+.client-name {
+    font-weight: 600;
+    color: var(--accent-color);
+}
+
+.cta-footer-results {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 1px solid #333;
+}
+
+.cta-footer-results h3 {
+    font-size: 1.8em;
+    color: var(--accent-color);
+}
+
+/* 5. FORMULÁRIO DE AGENDAMENTO */
+.form-section {
+    background-color: var(--light-bg);
+}
+
+.form-box {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-box h3 {
+    color: var(--accent-color);
+    font-size: 2em;
+}
+
+.form-box p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+form input[type="text"], 
+form input[type="tel"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.objective-options {
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.objective-options label {
+    display: inline-block;
+    margin-left: 5px;
+    margin-right: 20px;
+    font-weight: 400;
+}
+
+.form-box .cta-button {
+    width: 100%;
+    margin-top: 30px;
+}
+
+.form-disclaimer {
+    font-size: 0.9em;
+    color: #888;
+    margin-top: 20px;
+}
+
+/* 6. RODAPÉ */
+footer {
+    background-color: var(--primary-color);
+    color: #aaa;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer-content {
+    padding: 20px;
+}
+
+.social-links a {
+    color: var(--accent-color);
+    font-size: 2em;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #fff;
+}
+
+footer p {
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+
+/* RESPONSIVIDADE (MOBILE FIRST) */
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text h2 {
+        text-align: center;
+    }
+
+    .profile-pic {
+        max-width: 250px;
+        margin-bottom: 20px;
+    }
+
+    .credentials {
+        justify-content: center;
+    }
+
+    .results-grid {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .result-card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .section {
+        padding: 40px 0;
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    .hero-content .subtitle {
+        font-size: 1.1em;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+}
